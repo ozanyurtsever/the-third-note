@@ -18,6 +18,8 @@ The voice took a few tries. At first I could tell someone was talking, but I had
 
 If you want to poke around, the program starts on [line 1,025](film.bits#L1025), the drawing code on [line 4,097](film.bits#L4097) and the voice synthesizer on [line 8,193](film.bits#L8193).
 
+Curious whether Codex actually wrote those bits? [See the tool call excerpts and token counts](evidence/README.md). You can check all 1,793 instruction positions without running the movie.
+
 ## Render it yourself
 
 You’ll need an **Apple silicon Mac** and about **5 GB of free space**. I tested this on an M2 Max running macOS 15.7.7.
